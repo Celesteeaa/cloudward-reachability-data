@@ -1,0 +1,49 @@
+地区,公开节点数,协议,目标服务,测试日期,可达结果,失败项,判定依据
+香港,1,VLESS-Reality,ChatGPT,2026-12-09,不可达,HTTP 403,HTTP 403，无应用页标题
+香港,1,VLESS-Reality,Claude,2026-12-09,地区受限,跳转地区不可用页,HTTP 200，标题：App unavailable in region
+香港,1,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+香港,1,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+香港,1,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+香港,1,VLESS-Reality,TikTok,2026-12-09,地区受限,跳转 About 页，未进入应用页,HTTP 200，最终地址 tiktok.com/about，标题：About | TikTok
+东京,2,VLESS-Reality,ChatGPT,2026-12-09,可达,—,HTTP 200，页面标题：ChatGPT
+东京,2,VLESS-Reality,Claude,2026-12-09,需登录验证,人机验证页（HTTP 403）,HTTP 403，标题：Just a moment...
+东京,2,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+东京,2,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+东京,2,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+东京,2,VLESS-Reality,TikTok,2026-12-09,需登录验证,东京两台结果不一致：一台应用页标题正常，一台 WAF/登录壳页,两台均为 HTTP 200；一台标题 TikTok - Make Your Day，一台无应用页标题
+洛杉矶,1,VLESS-Reality,ChatGPT,2026-12-09,可达,—,HTTP 200，页面标题：ChatGPT
+洛杉矶,1,VLESS-Reality,Claude,2026-12-09,需登录验证,人机验证页（HTTP 403）,HTTP 403，标题：Just a moment...
+洛杉矶,1,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+洛杉矶,1,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+洛杉矶,1,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+洛杉矶,1,VLESS-Reality,TikTok,2026-12-09,可达,—,HTTP 200，页面标题：TikTok - Make Your Day
+西雅图,1,VLESS-Reality,ChatGPT,2026-12-09,可达,—,HTTP 200，页面标题：ChatGPT
+西雅图,1,VLESS-Reality,Claude,2026-12-09,需登录验证,人机验证页（HTTP 403）,HTTP 403，标题：Just a moment...
+西雅图,1,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+西雅图,1,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+西雅图,1,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+西雅图,1,VLESS-Reality,TikTok,2026-12-09,可达,—,HTTP 200，页面标题：TikTok - Make Your Day
+阿姆斯特丹,1,VLESS-Reality,ChatGPT,2026-12-09,可达,—,HTTP 200，页面标题：ChatGPT
+阿姆斯特丹,1,VLESS-Reality,Claude,2026-12-09,需登录验证,人机验证页（HTTP 403）,HTTP 403，标题：Just a moment...
+阿姆斯特丹,1,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+阿姆斯特丹,1,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+阿姆斯特丹,1,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+阿姆斯特丹,1,VLESS-Reality,TikTok,2026-12-09,可达,—,HTTP 200，页面标题：TikTok - Make Your Day
+伦敦,1,VLESS-Reality,ChatGPT,2026-12-09,可达,—,HTTP 200，页面标题：ChatGPT
+伦敦,1,VLESS-Reality,Claude,2026-12-09,需登录验证,人机验证页（HTTP 403）,HTTP 403，标题：Just a moment...
+伦敦,1,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+伦敦,1,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+伦敦,1,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+伦敦,1,VLESS-Reality,TikTok,2026-12-09,可达,—,HTTP 200，页面标题：TikTok - Make Your Day
+法兰克福,1,VLESS-Reality,ChatGPT,2026-12-09,可达,—,HTTP 200，页面标题：ChatGPT
+法兰克福,1,VLESS-Reality,Claude,2026-12-09,需登录验证,人机验证页（HTTP 403）,HTTP 403，标题：Just a moment...
+法兰克福,1,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+法兰克福,1,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+法兰克福,1,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+法兰克福,1,VLESS-Reality,TikTok,2026-12-09,可达,—,HTTP 200，页面标题：TikTok - Make Your Day
+新加坡,1,VLESS-Reality,ChatGPT,2026-12-09,可达,—,HTTP 200，页面标题：ChatGPT
+新加坡,1,VLESS-Reality,Claude,2026-12-09,需登录验证,人机验证页（HTTP 403）,HTTP 403，标题：Just a moment...
+新加坡,1,VLESS-Reality,Gemini,2026-12-09,可达,—,HTTP 200，最终地址 gemini.google.com/app
+新加坡,1,VLESS-Reality,Figma,2026-12-09,可达,—,"HTTP 200，页面标题：Figma: The collaborative canvas for design, code, and AI"
+新加坡,1,VLESS-Reality,YouTube,2026-12-09,可达,—,HTTP 200，页面标题：YouTube
+新加坡,1,VLESS-Reality,TikTok,2026-12-09,需登录验证,WAF/登录壳页，无应用页标题,HTTP 200，无应用页标题
