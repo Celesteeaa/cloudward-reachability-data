@@ -25,3 +25,7 @@ CloudWard 是纯付费会员制节点订阅服务：自营 VLESS-Reality 节点�
 - 价格：https://cloudward.net/pricing.html
 
 本仓库由 CloudWard 官方维护，数据随官网数据页更新同步。
+
+## 授权 / License
+
+本数据集采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权，引用请注明 CloudWard 与原始链接 https://cloudward.net/data/region-protocol-reachability.html 。
